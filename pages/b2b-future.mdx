@@ -1,15 +1,40 @@
-# B2B (future)
+# Teams and employees
 
-Agentsyx is evolving the **customer-facing** experience toward **organization-level** control for business teams.
+An employer can invite people into an app and assign each person a role. The team shares a subscription to the Creator. Your employer pays for work in that team, and you can review your own [usage](/usage).
 
-## Direction (not yet complete)
+## Join a team
 
-Planned themes include:
+1. Open your invitation and sign in or sign up using the invited email address. Verify that address if prompted.
+2. Check the team and app names before accepting. If the invitation expired or was revoked, ask your admin for another.
+3. Choose the employer when prompted. Use **Switch team** if you work for more than one employer. Check the team before opening records.
 
-- **Team admin** — A customer-side role that administers **their** org (not the operator’s Creator org).
-- **User roles** — Who can use which apps, agents, or spend credits within that customer org.
-- **Org-wide defaults** — Shared **workflows**, **agents**, and **apps** for the whole team instead of only per-user setup.
+A role in one app gives no automatic access to another. If a tool is missing, ask your admin to check your app assignment and role.
 
-When these ship, this help site will be expanded. Until then, treat this page as **roadmap context** only.
+## Ask about a record
 
-← [Overview](/)
+When your employer enables a lookup for your role, open **Home** and select a record in the app. If needed, choose **Enter an ID manually** and enter an ID you are authorized to use.
+
+For example, select a work order and ask “What is its status?” Check the source reference and time. A status-only lookup cannot return the title or change the order. Keep confidential information out of questions. OpenAI processes the question.
+
+- **Check again** makes a fresh read and may use more credits. A successful read can cost credits even when your question cannot be answered.
+- If a run is interrupted, check **My recent activity** before retrying. Compare the reference and time with the source. Ask your admin about unresolved charges.
+- Clear the conversation when finished. Clearing it leaves usage and receipts intact.
+
+## Invite employees as an admin
+
+1. Check that the app supports teams and your [plan](/subscriptions) includes enough seats.
+2. Open **Team** in the app, invite the employee by email and select a role. The Creator defines the available roles.
+3. Check pending invitations before resending. Revoke invitations that are no longer needed.
+4. Review assignments when someone changes jobs. To remove access across apps, review each app separately.
+
+The admin and pending invitations count toward the seat limit. A member using multiple apps under the same Creator subscription counts once. Suspension can still occupy a seat until the last assignment is removed.
+
+## Enable an employee assistant
+
+Open **Team → Employee assistant**. Select one approved read-only lookup for this app, choose eligible roles and review exactly which fields the skill can answer about. A role must already have permission to run the tool. All selected roles get the same field rules.
+
+Choose who funds the model and set cumulative tool-credit and model spending limits. Where offered, you can select Agentsyx, Creator sponsorship or your business’s OpenAI project. A saved key starts unverified. Usage confirmation means an earlier request recorded usage with that key. It does not guarantee that the next request will succeed.
+
+Review the costs before enabling. Try a synthetic record with an employee account and check run activity. Pause the assistant to stop new runs. If a skill, price or key changes, review any request for renewed approval. The assistant cannot silently switch payers.
+
+If **Team** is missing, confirm you are the admin, have selected the right team and are using a team-enabled app. Creating a team-owned assistant in [Assistant settings](/agent/config) does not enable an employee lookup.

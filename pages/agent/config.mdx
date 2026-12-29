@@ -1,69 +1,19 @@
-# Config
+# Assistant settings
 
-The **Config** tab is titled **Agent config** in the UI. Everything here is about **which agent you’re using**, **how it behaves**, and **which apps (and tools) are wired to it**.
+Open **Assistant** and go to **Assistant settings**. Choose an existing assistant or create one for a specific task, such as preparing a daily work summary.
 
-## Select Agent
+## Create an assistant
 
-At the top, **Select Agent** lists every agent you can use. Each entry shows a **name** and a **scope**:
+1. Choose **Personal** for your own use. If you administer a team, you can also choose a team-owned assistant and select the team. Only admins can use that configuration. [Employee access](/b2b-future) is managed separately.
+2. Give it a recognizable name. Add an optional description and instructions. For example, “Group work orders by priority and include the order number in each row.”
+3. Select **Create assistant**. For later edits, use **Save changes** before switching away. Discarding a draft loses those edits.
 
-- **user** — Your personal agent.
-- **team** — Tied to a team (when your account has team-scoped agents).
+Instructions guide responses. They cannot grant permissions to tools or records. Keep passwords and keys out of the instructions.
 
-Choosing a different agent **updates chat and connections** for the **[Agent (chat)](/agent/chat)** tab.
+## Choose available apps
 
-### Add new agent
+Under **Available apps**, expand an app to inspect its details. Turn its connection on or off for the selected assistant. Connection changes save immediately, independently of profile edits. Turning off a connection leaves your subscription in place.
 
-Pick **+ Add new agent** to open the **Create New Agent** form.
+If an app is missing, check the current Creator, deployment and [subscription](/subscriptions). The [Directory](/agent/directory) can show apps beyond the ones available to this assistant.
 
-1. **Scope**
-   - **User** — Agent belongs to you.
-   - **Team** — Agent belongs to a team. You must pick a **team** from the list.  
-     Only teams where you’re a **team admin** appear. If the list is empty, you can’t create a **team** agent until you have an eligible team.
-
-2. **Name** (required) — Shown in the selector and in the **[Agent](/agent/chat)** header.
-
-3. **Description** (optional) — Notes for yourself or teammates about what this agent is for.
-
-4. **System message** (optional) — Instructions for how the agent should behave in **chat** (tone, constraints, what to prioritize). This is **your** prompt layer on top of the model.
-
-5. **Create Agent** — Creates the agent, selects it, and clears the form.
-
-Close the form with **X** if you change your mind.
-
-## Agent profile (after you select an agent)
-
-With an agent selected (and not in the “create” form), you’ll see:
-
-- **Name** — Required. Empty name can’t be saved.
-- **Description** — Optional longer text.
-- **System message** — Optional instructions (same idea as when creating).
-
-**Save Changes** only enables when something **changed** and **Name** is non-empty. Saving updates the agent for future chats.
-
-## Available Apps (connect apps to *this* agent)
-
-This section lists **apps from creators you’re subscribed to** (and sometimes an app you opened **ad-hoc** for this session).
-
-- **Toggle on** — Connects that app to **this** agent so its **tools** (and related behavior) show up in **[Agent (chat)](/agent/chat)**.  
-  The first time you connect, Agentsyx may also **add the app to your personal pool** of apps if it wasn’t there yet.
-
-- **Toggle off** — Disconnects the app from **this** agent only (it doesn’t necessarily cancel a subscription—see **[Subscriptions](/subscriptions)**).
-
-### Expand an app row
-
-Click the **row header** (chevron) to expand. You’ll see:
-
-- **Refresh** — Reloads **tools**, **resources**, and **prompts** from the live app.
-- **Tools** — Names, short descriptions, and sometimes **input shape** (what the tool expects). If the list is empty, the app may expose no tools or the fetch failed (try **Refresh**).
-- **Resources** — URIs and metadata the app exposes.
-- **Prompts** — Named prompts the app offers.
-
-### **ad-hoc** label
-
-If you opened an app from a **link** or similar path **before** it’s in your normal pool, Config may show **ad-hoc** instead of a connect **switch**. Use the **Creator** tab or your creator’s flow to **subscribe / add** the app properly, then configure it here.
-
-### No apps listed?
-
-You’ll see a short message to **subscribe** to a creator in the **[Creator](/agent/creator-tab)** tab first. Until you have entitlements, **Available Apps** can be empty.
-
-← [Agent workspace](/agent) · [Agent (chat)](/agent/chat) · [Creator](/agent/creator-tab)
+Select **Back to Assistant** and [try a question](/agent/chat). Tool calls can use credits.

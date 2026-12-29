@@ -1,8 +1,8 @@
 {
   "index": "Overview",
-  "chat": "Agent (chat)",
-  "config": "Config",
-  "app-panel": "App",
-  "creator-tab": "Creator",
+  "chat": "Assistant",
+  "config": "Assistant settings",
+  "app-panel": "App home",
+  "creator-tab": "Creator directory",
   "directory": "Directory"
 }
